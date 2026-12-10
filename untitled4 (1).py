@@ -18,7 +18,7 @@ from sklearn.metrics import silhouette_score
 
 import pandas as pd
 
-df = pd.read_excel('/content/EduPro Online Platform.xlsx')
+df = pd.read_excel('EduPro Online Platform.xlsx')
 
 df.head()
 
